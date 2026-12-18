@@ -1,5 +1,5 @@
 // swift-tools-version: 5.9
-// MediaNetAdSDK — version 1.1.0
+// MediaNetAdSDK — version 1.1.1
 //
 // Wrapper-only distribution manifest (repo split, >= 0.4.8):
 //   - OMSDK_Medianet comes from the OMSDK-Medianet-dist package — never declare
@@ -40,15 +40,15 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MediaNetAdSDK",
-            url: "https://github.com/media-net/MediaNetAdSDK-dist/releases/download/v1.1.0/MediaNetAdSDK.xcframework.zip",
-            checksum: "8468db1a91905dace2411532f9a88a90555ab90758a477e541679516814a52b5"
+            url: "https://github.com/media-net/MediaNetAdSDK-dist/releases/download/v1.1.1/MediaNetAdSDK.xcframework.zip",
+            checksum: "4775e0e37c772712e69cdd1896d22861f8b831cce8251c57fff40cab1e84110c"
         ),
         // Namespaced Prebid Mobile fork the wrapper links. Hosted here because a
         // binary target cannot bundle another binary's dependencies.
         .binaryTarget(
             name: "MNPrebidMobile",
-            url: "https://github.com/media-net/MediaNetAdSDK-dist/releases/download/v1.1.0/MNPrebidMobile.xcframework.zip",
-            checksum: "b54a0cdbde05541485c30ee2eb02b8751dfc4614772cf3807ed84da21d289132"
+            url: "https://github.com/media-net/MediaNetAdSDK-dist/releases/download/v1.1.1/MNPrebidMobile.xcframework.zip",
+            checksum: "3ad535c4400d7f0cdcd413d883d6a515a9d0ac35061f73dd68b9bc51db2b4a23"
         ),
         // Carries the GoogleMobileAds + OMSDK_Medianet package edges into the
         // product link graph (binary targets cannot declare dependencies).
